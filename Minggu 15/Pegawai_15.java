@@ -29,6 +29,7 @@ public class Pegawai_15 {
 			}
 			int maxJam = findMaxHours(jam[e]);
 			String status = determineOvertimeStatus(totalJam);
+			System.out.println("nama pekerja: "+ nama);
 			System.out.println("Max hour: "+maxJam);
 			System.out.println("Overtime status: "+status);
         }
@@ -46,7 +47,9 @@ public class Pegawai_15 {
 			}
 		}
 		System.out.println("Max hours from all employees: "+max+", at day "+(idxMax+1));
-    }
+    	fr.close();
+		fhr.close();
+	}
     static int findMaxHours(int[] workHours){
 		int max = workHours[0];
 		for(int i=1;i<workHours.length;i++){
@@ -55,6 +58,7 @@ public class Pegawai_15 {
 			}
 		}
 		return max;
+		
 	}
     static String determineOvertimeStatus(int totalHours){
 		if(totalHours>40)
@@ -62,4 +66,5 @@ public class Pegawai_15 {
 		else
 			return "NO OVERTOME";
 	}
+	
 }

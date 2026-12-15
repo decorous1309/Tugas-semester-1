@@ -29,7 +29,6 @@ public class Pegawai_15 {
 			}
 			int maxJam = findMaxHours(jam[e]);
 			String status = determineOvertimeStatus(totalJam);
-			System.out.println("nama pekerja: "+ nama);
 			System.out.println("Max hour: "+maxJam);
 			System.out.println("Overtime status: "+status);
         }
